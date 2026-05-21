@@ -650,6 +650,9 @@ main > * > div.imageBlocks section > a.cta
     flex-wrap: nowrap
     column-gap: 20px
     align-items: center
+    @media phoneRule
+        display: block
+
 
 
 
@@ -1027,7 +1030,9 @@ article.basicContent hr
     background-color: #fefefe
     padding: padStd padStd
     @media phoneRule
-        padding: padL padL
+        padding: 0
+        box-shadow: none
+        border: none
 
 .card > div:first-of-type
     border-radius: 20px 20px 0 0
@@ -1035,11 +1040,20 @@ article.basicContent hr
 .card > div:last-of-type
     border-radius: 0 0 20px 20px
 
-
 .card > div:nth-child(1):nth-last-child(1),
 .card > div:nth-child(1):nth-last-child(1) ~ div
     border-radius: 20px 20px 20px 20px
 
+.card > div.brand9bg
+    @media phoneRule
+        padding: padL
+        border-radius: 10px !important
+.card > div.brand9bg > div div:last-of-type
+    @media phoneRule
+        margin-top: marM
+.card > div.brand9bg h6
+    @media phoneRule
+        display: inline
 
 table.listItems
     font-size:1.1em
@@ -1053,6 +1067,10 @@ table.listItems td
 table.listItems.cart td
     padding: 5px 10px
     border: none
+    @media phoneRule
+        padding-left: 0
+        padding-right: 0
+        position: relative
 table.listItems thead
     @media phoneRule
         display: none
@@ -1062,17 +1080,32 @@ table.listItems tbody td
         padding: 10px 5px 5px 5px
         display: block
         border:none
+table.listItems.cart:not(.summaryTable) tbody tr td
+    @media phoneRule
+        //display: inline
+table.listItems.cart:not(.summaryTable) tbody tr td:first-of-type
+    @media phoneRule
+        display: block
+        margin-top: marL
+        margin-bottom: marXS
 table.listItems tbody tr td:first-of-type
     @media phoneRule
-        margin-top: marL
+        margin-top: 0
 table.listItems tbody tr td:last-of-type
     @media phoneRule
-        border-bottom: 1px solid brand3
-        padding-bottom: marXL
+        border-bottom: 1px solid brand1
+        padding-bottom: padXL
         padding-top: padL
         margin-bottom: marM
-        
-
+table.listItems.cart td .ctaButton.nowrap
+table.listItems.cart td div.forms
+    @media phoneRule
+        position: absolute
+        right: 0
+table.listItems.cart td br
+    @media phoneRule
+        {test}
+        display: none
 table.listItems tr:last-of-type td
     border-bottom: none  
 
@@ -1096,6 +1129,17 @@ table.listItems tbody td:last-child
     table.listItems.orderHistory td:nth-child(5) > *:before
         content: 'Status'  
 
+.listItems.cart.summaryTable
+    @media phoneRule
+        margin-top: marL
+.listItems.cart.summaryTable td
+    @media phoneRule
+        padding: 0
+        border-bottom: none
+table.listItems.summaryTable tr:last-of-type td:last-child
+    @media phoneRule
+        border-bottom: 4px solid brand1 
+        padding-bottom: padXL
 
 /* checkout custom */
 .accountSignIn div.signInHidden
@@ -1103,6 +1147,29 @@ table.listItems tbody td:last-child
 
 tr.spanRowCentered td
     text-align: center !important
+
+tr.relatedProduct.spanRowCentered td    
+    @media phoneRule
+        border-bottom: none !important
+        padding: 0 !important
+
+tr.relatedProduct.spanRowCentered td a.ctaButton
+    margin: 0 marStd
+    @media phoneRule
+        display: block
+        margin-top: 1em
+        margin-bottom: 1em
+
+tr.relatedProduct.spanRowCentered td a:not(.ctaButton)
+    @media phoneRule
+        display: none
+tr.relatedProduct:last-of-type
+    @media phoneRule
+        display: flex
+        flex-wrap: nowrap
+        column-gap: 1em
+
+
 tr.spanRowLeft td
     text-align: left !important
 
@@ -1111,10 +1178,22 @@ tr.spanRowLeft td
 .cartTotals
     padding: 10px
     @media phoneRule
-        padding: 10px 5px 5px 5px
+        padding:0
+        margin-top: marXL
+
+
 
 
 .cartOverrides section.cartPanel
     @media dtrigger
         position: sticky;
         top: 2em
+
+.simpleFlex.centeredVert
+    @media phoneRule
+        text-align: center
+.simpleFlex.centeredVert > span.smaller
+    @media phoneRule
+        display: block
+        text-align: center
+        margin-top: 1em;
