@@ -293,7 +293,7 @@
                     </div>
 
                     <span class="spacer spacer5"></span>
-                    <h4><i class="icon-tdtruck-light"></i>&nbsp;&nbsp;Delivery</h4>
+                    <h4>Delivery</h4>
 
                     <form>
 
@@ -305,14 +305,35 @@
 
                             <!-- if logged in fetch saved addresses -->
                             <span class="spacer spacer3"></span>
-                                <div class="forms select-container"> 
-                                    <select>
-                                        <option>Select an address for delivery</option>
-                                        <option>1/25 Somestreet Ave, Riccarton, Christchurch 8022</option>
-                                        <option>1048 Tram Rd, Swannanoa, Kaiapoi 7692</option>
-                                        <option>-- Find a new address --</option>
-                                    </select>
+                            <span class="spacer spacer3 m"></span>
+                        
+                            <div class="card">
+                                <div>
+                                    <p><strong>SELECT ADDRESS</strong></p>
+                                
+                                    <div class="simpleFlex noSpace stayFlexed">
+                                        <input type="radio" name="delivery" id="option1">
+                                        <label for="option1"><h6>1 / 25 Somestreet Ave, Riccarton, Christchurch 8022<br><em class="brand10color">NZ Residential Shipping Address</em></h6></label>
+                                    </div>
+
+                                    <span class="spacer spacer3"></span>
+
+                                    <div class="simpleFlex noSpace stayFlexed">
+                                        <input type="radio" name="delivery" id="option2">
+                                        <label for="option2"><h6>1048 Tram Rd, Swannanoa, Kaiapoi 7692<br><em class="brand10color">NZ Rural Shipping Address</em></h6></label>
+                                    </div>
+
+                                    <span class="spacer spacer3"></span>
+
+                                    <a href="#" class="ctaButton">Deliver to a new address</a>
+
+                                    <span class="spacer spacer3 d"></span>
+
+                                    
                                 </div>
+                            </div>
+                            <span class="spacer spacer3"></span>
+
                             <!-- if logged in fetch saved addresses -->
                         
 

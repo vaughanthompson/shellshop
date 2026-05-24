@@ -101,7 +101,7 @@
   color: rgba(255,211,0,0.08);
 }
 .brand10color {
-  color: #514d4c;
+  color: #b4b4b4;
 }
 .brand0bg {
   background-color: #000 !important;
@@ -134,7 +134,7 @@
   background-color: rgba(255,211,0,0.08) !important;
 }
 .brand10bg {
-  background-color: #514d4c !important;
+  background-color: #b4b4b4 !important;
 }
 .brand0border {
   border-color: #000 !important;
@@ -167,7 +167,7 @@
   border-color: rgba(255,211,0,0.08) !important;
 }
 .brand10border {
-  border-color: #514d4c !important;
+  border-color: #b4b4b4 !important;
 }
 .good {
   color: #39b54a;
@@ -2128,6 +2128,19 @@ main > * > div.imageBlocks section > a.cta {
 @media screen and (max-width: 750px) {
   .simpleFlex {
     display: block;
+  }
+}
+.simpleFlex.noSpace {
+  -webkit-column-gap: 0;
+  -moz-column-gap: 0;
+  column-gap: 0;
+}
+@media screen and (max-width: 750px) {
+  .simpleFlex.stayFlexed {
+    display: -webkit-box !important;
+    display: -ms-flexbox !important;
+    display: box !important;
+    display: flex !important;
   }
 }
 .simpleFlex.flexSpaced {
