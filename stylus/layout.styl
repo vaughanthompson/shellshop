@@ -959,6 +959,16 @@ div.spaceBetween
         width: 85%
 
 /* brands strip */
+@media phoneRule
+    .brandStrip div
+        display: flex
+        flex-wrap: wrap
+        justify-items: space-around
+        row-gap: 1em
+    .brandStrip a img
+        max-height: 45px !important
+    .brandStrip h4
+        display: none
 @media ttrigger
     .brandStrip div.content section
         padding-top: padStd

@@ -2583,6 +2583,27 @@ div.spaceBetween {
     width: 85%;
   }
 }
+@media screen and (max-width: 750px) {
+  .brandStrip div {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: box;
+    display: flex;
+    -webkit-box-lines: multiple;
+    -moz-box-lines: multiple;
+    -o-box-lines: multiple;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    justify-items: space-around;
+    row-gap: 1em;
+  }
+  .brandStrip a img {
+    max-height: 45px !important;
+  }
+  .brandStrip h4 {
+    display: none;
+  }
+}
 @media screen and (min-width: 750px) {
   .brandStrip div.content section {
     padding-top: 1.5vw;
