@@ -665,6 +665,11 @@ main > * > div.imageBlocks section > a.cta
 
 .simpleFlex.flexSpaced 
     column-gap: 4vw
+.simpleFlex.flexSpacedTight
+    column-gap: 3vw
+    @media phoneRule
+        //display: block
+        justify-content: space-between
 footer .simpleFlex.flexSpaced 
     column-gap: 3vw
 .simpleFlex.centered 
@@ -978,21 +983,101 @@ div.spaceBetween
         margin: 0
         width: 85%
 
+.miniRego h4 
+    //max-width: 20vw
+.miniRego .findOil
+    border-radius: 10px
+    margin-bottom: 10px
+    padding: 15px 20px
+    @media phoneRule
+        text-align: center
+.miniRego .findOil input[type=text]
+    width: 200px
+    @media phoneRule
+        width: 100%
+.miniRego .findOil
+    @media phoneRule
+        width: 100%
+
+
 /* brands strip */
+.brandStrip div.content
+    align-items: center
+    justify-content: space-between
+.brandStrip div.flexSpaced > *
+.brandStrip a
+    text-decoration: none !important
+.brandStrip a span
+    display: block
+    text-decoration: none !important
+    font-size: 1.2em
+    line-height: 1.4em
+.brandStrip a img
+    height: 50px
+    width: auto
 @media phoneRule
     .brandStrip div
         display: flex
         flex-wrap: wrap
         justify-items: space-around
-        row-gap: 1em
+        row-gap: 1em    
     .brandStrip a img
         max-height: 45px !important
+    .brandStrip h4 br
+        display: none;
     .brandStrip h4
-        display: none
+        //display: none
+    .brandStrip a span
+        font-size: 1em
+        line-height: 1.2em
 @media ttrigger
+    .brandStrip
+        //padding-left: padL
+        //padding-right: padL
+        padding-left: 0
+        padding-right: 0
+    .brandStrip div.content
+        justify-content: center
+        column-gap: 4vw
     .brandStrip div.content section
-        padding-top: padStd
-        padding-bottom: padStd
+        padding: padStd
+        flex: 0 1 1px
+    .brandStrip div.content section:first-of-type
+        padding-right: 0
+    .brandStrip div.content section:last-of-type
+        //flex-basis: 30vw
+        padding-left: 0
+    .brandStrip div.content section:last-of-type h4
+        margin-left: auto
+@media medDesktop
+    .brandStrip section
+        //{test}
+    .brandStrip a img
+        height: 45px
+        width: auto
+    .brandStrip h4 br
+        display: none;
+    .brandStrip div.content
+        display: block
+    .brandStrip section > div.simpleFlex
+        justify-content: center
+    .brandStrip div.content section:first-of-type
+        padding-top: padM
+        padding-bottom: padM
+        padding-left: 0
+    .brandStrip div.content section:last-of-type
+        padding-top: 0
+    .brandStrip div.content section:last-of-type h4
+        margin-left: 0
+    .brandStrip a span
+        font-size: 1em
+        line-height: 1.2em
+    .brandStrip div.miniRego
+        display: flex
+        align-items: center
+        column-gap: 3vw
+    .brandStrip div.miniRego div.findOil
+        padding: 8px 8px 5px 8px
 
 
 
